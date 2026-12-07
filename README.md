@@ -2,7 +2,6 @@
 
 A FastAPI and PostgreSQL REST API for products, inventory, customers, and order processing.
 
-> **Attribution:** Originally published by AbhinavXGit — [https://github.com/AbhinavXGit/ecommerce-inventory-order-management](https://github.com/AbhinavXGit/ecommerce-inventory-order-management). Republished with permission. See [ATTRIBUTION.md](ATTRIBUTION.md).
 
 # E-Commerce Inventory & Order Management System
 
